@@ -1,5 +1,7 @@
+#![doc = include_str!("../README.md")]
+
 mod errors;
 mod util;
 
-pub use serde_json;
-pub use util::*;
+mod hdr;
+pub use hdr::*;
