@@ -1,6 +1,6 @@
 [package]
 name = "fractic-aws-secrets"
-version = "0.2.0-beta.1"
+version = "0.2.0"
 edition = "2024"
 description = "Fetches AWS Secrets Manager secrets and reads their JSON keys."
 license = "MIT"
@@ -13,7 +13,7 @@ exclude = ["/AGENTS.md", "/CLAUDE.md", "/_"]
 [dependencies]
 aws-config = "^1.5.1"
 aws-sdk-secretsmanager = "^1.35.0"
-fractic-server-error = { version = "0.6.0-beta.1", git = "https://github.com/fractic-io/rust-server-error.git" }
+fractic-server-error = { version = "0.6.0", git = "https://github.com/fractic-io/rust-server-error.git" }
 serde_json = "^1.0.118"
 
 [lints.clippy]
