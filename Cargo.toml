@@ -8,6 +8,7 @@ repository = "https://github.com/fractic-io/rust-aws-secrets"
 readme = "README.md"
 keywords = ["aws", "secrets-manager", "secrets"]
 categories = ["api-bindings"]
+exclude = ["/AGENTS.md", "/CLAUDE.md", "/_"]
 
 [dependencies]
 aws-config = "^1.5.1"
